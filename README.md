@@ -1,29 +1,45 @@
-# Portfolio repair package
+# tanvir-ahmed-fahim.github.io
 
-## Upload all files together
-1. Extract this ZIP into a new folder.
-2. Open the extracted folder: index.html and all images must be visible together.
-3. Open the ROOT of fahim131013/fahim131013.github.io on GitHub.
-4. Click Add file > Upload files > choose your files.
-5. Select EVERY file in this extracted folder (Ctrl+A), then Open.
-6. Wait for all 30 files to upload and click Commit changes.
-7. Wait for the latest Pages workflow to show a green check, open the website and press Ctrl+F5. Press Ctrl+0 to reset browser zoom to 100%.
+Personal academic website of Tanvir Ahmed Fahim, published with GitHub Pages at
+<https://tanvir-ahmed-fahim.github.io/>.
 
-No deletion is needed. This package has no subfolders, making it easier to upload with the file picker. Keep all files at the repository root. Existing assets, styles.css and script.js can remain: the repaired page uses root-level images, portfolio-v4.css and portfolio-v4.js.
+It is a single static page with no build step: plain HTML, CSS and a small amount of JavaScript.
 
-## Repairs
-- Explicit width and height on every SVG icon, including fallback inline sizing.
-- New CSS and JavaScript filenames avoid cached copies of previous assets.
-- All 21 gallery images and both CVs are included beside index.html.
-- The dot after Fahim in the main heading is removed.
-- Existing galleries, captions, contact form and other portfolio content retained.
+## Structure
 
-## Activate email delivery
-After publishing, submit the contact form once. Open the FormSubmit confirmation email sent to tanvirahmedfahim.baiust@gmail.com and activate the form. Check Spam if needed. Send a second test to verify delivery. No email delivery test has been sent by the builder.
+```
+index.html            main page
+thanks.html           shown after the contact form is sent
+404.html              page-not-found
+favicon.svg
+assets/
+  css/style.css
+  js/main.js          mobile menu, publication filter, image viewer
+  docs/               CV and professional résumé (PDF)
+  img/
+    profile/          portrait
+    projects/         project figures (name.jpg full size, name-sm.jpg thumbnail)
+    experience/       Nagorik TV and Bangladesh Army photos
+    awards/           Best Poster Award photos
+```
 
-The Army portrait is AI-assisted in its color and clarity enhancement. The retirement card is a redacted public preview. Scientific diagrams, results and certificates retain supplied content. The gallery's full-size view displays the complete images. All public website images can be saved by visitors.
+## Common updates
 
-## Visual update v4
-Colored tool cards and category icons, tool monograms, subtle hover/reveal animations, four detailed Leadership & Service entries, and a PhD aspiration paragraph. Descriptions use the supplied professional CV; cadet/scouting dates are omitted because the supplied CVs disagree. Reduced-motion preferences are respected. Upload all 30 files from this package together. The current stylesheet and script are portfolio-v4.css and portfolio-v4.js.
+**Add a publication.** In `index.html`, copy one `<li class="pub">` block and set its
+`data-status` to `published`, `accepted` or `review`, then update the counts on the four filter
+buttons. Numbering is automatic.
 
-The contact address uses a separate icon column so both address lines align.
+**Move a paper from accepted to published.** Change its `data-status` and the label inside its
+`status` badge, move the block up with the other published papers, and update the counts.
+
+The page is generated from plain HTML; edit `index.html` directly.
+
+**Replace the CV.** Overwrite `assets/docs/Tanvir-Ahmed-Fahim-CV.pdf` with the new file, keeping the same name.
+
+**Add images.** Keep the long edge at about 1600 px for the full image and 720 px for the
+`-sm` thumbnail, saved as JPEG.
+
+## Contact form
+
+The form uses [FormSubmit](https://formsubmit.co). The first message sent to a new address
+triggers a confirmation email to tanvirahmedfahim.baiust@gmail.com, which must be accepted once.

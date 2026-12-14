@@ -1,218 +1,635 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101f30">
-<title>Tanvir Ahmed Fahim | EEE &amp; Antenna Research</title>
-<meta name="description" content="Tanvir Ahmed Fahim’s portfolio: THz and MIMO antenna research, machine learning, IoT projects, and electrical and electronic engineering.">
-<meta property="og:title" content="Tanvir Ahmed Fahim | Research &amp; Engineering">
-<meta property="og:description" content="Exploring antennas, intelligent systems, and the next generation of wireless communication.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://fahim131013.github.io/portrait.png">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="portfolio-v4.css">
-<style id="nagorik-gallery-thumbnails">
-.document-gallery.nagorik-gallery .gallery-thumbs {
-    display: flex;
-}
-</style>
-<script src="portfolio-v4.js" defer></script>
-<noscript><style>.paper[hidden]{display:grid}.filters,.publication-count,.menu-toggle,.copy-email{display:none}@media(max-width:760px){nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;width:auto;padding:8px;gap:12px;font-size:12px}.header{height:auto}.nav-wrap{flex-wrap:wrap}}</style></noscript>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanvir Ahmed Fahim | Antenna, THz &amp; Wireless Research</title>
+  <meta name="description" content="Tanvir Ahmed Fahim, Electrical and Electronic Engineer (BAIUST). Research on graphene-based THz antennas, MIMO antennas, RF and microwave engineering, and machine-learning-assisted antenna design. PhD aspirant.">
+  <meta name="author" content="Tanvir Ahmed Fahim">
+  <link rel="canonical" href="https://tanvir-ahmed-fahim.github.io/">
+  <meta name="theme-color" content="#0e2033">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Tanvir Ahmed Fahim | Research &amp; Engineering">
+  <meta property="og:description" content="Exploring antennas, intelligent systems, and the next generation of wireless communication.">
+  <meta property="og:url" content="https://tanvir-ahmed-fahim.github.io/">
+  <meta property="og:image" content="https://tanvir-ahmed-fahim.github.io/assets/img/profile/portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tanvir Ahmed Fahim",
+    "jobTitle": "Electrical and Electronic Engineer",
+    "url": "https://tanvir-ahmed-fahim.github.io/",
+    "image": "https://tanvir-ahmed-fahim.github.io/assets/img/profile/portrait.jpg",
+    "email": "mailto:tanvirahmedfahim.baiust@gmail.com",
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Bangladesh Army International University of Science and Technology"},
+    "knowsAbout": ["Antenna design", "Terahertz antennas", "MIMO antennas", "RF and microwave engineering", "Machine learning", "Internet of Things"],
+    "sameAs": ["https://scholar.google.com/citations?user=vqHgvY0AAAAJ", "https://orcid.org/0009-0000-4801-7598", "https://www.researchgate.net/profile/Tanvir-Ahmed-Fahim", "https://www.linkedin.com/in/tanvir-ahmed-fahim"]
+  }
+  </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol>
+<symbol id="i-orcid" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></symbol>
+<symbol id="i-researchgate" viewBox="0 0 24 24"><path fill="currentColor" d="M19.586 0c-.818 0-1.508.19-2.073.565-.563.377-.97.936-1.213 1.68a3.193 3.193 0 0 0-.112.437 8.365 8.365 0 0 0-.078.53 9 9 0 0 0-.05.727c-.01.282-.013.621-.013 1.016a31.121 31.123 0 0 0 .014 1.017 9 9 0 0 0 .05.727 7.946 7.946 0 0 0 .077.53h-.005a3.334 3.334 0 0 0 .113.438c.245.743.65 1.303 1.214 1.68.565.376 1.256.564 2.075.564.8 0 1.536-.213 2.105-.603.57-.39.94-.916 1.175-1.65.076-.235.135-.558.177-.93a10.9 10.9 0 0 0 .043-1.207v-.82c0-.095-.047-.142-.14-.142h-3.064c-.094 0-.14.047-.14.141v.956c0 .094.046.14.14.14h1.666c.056 0 .084.03.084.086 0 .36 0 .62-.036.865-.038.244-.1.447-.147.606-.108.385-.348.664-.638.876-.29.212-.738.35-1.227.35-.545 0-.901-.15-1.21-.353-.306-.203-.517-.454-.67-.915a3.136 3.136 0 0 1-.147-.762 17.366 17.367 0 0 1-.034-.656c-.01-.26-.014-.572-.014-.939a26.401 26.403 0 0 1 .014-.938 15.821 15.822 0 0 1 .035-.656 3.19 3.19 0 0 1 .148-.76 1.89 1.89 0 0 1 .742-1.01c.344-.244.593-.352 1.137-.352.508 0 .815.096 1.144.303.33.207.528.492.764.925.047.094.111.118.198.07l1.044-.43c.075-.048.09-.115.042-.199a3.549 3.549 0 0 0-.466-.742 3 3 0 0 0-.679-.607 3.313 3.313 0 0 0-.903-.41A4.068 4.068 0 0 0 19.586 0zM8.217 5.836c-1.69 0-3.036.086-4.297.086-1.146 0-2.291 0-3.007-.029v.831l1.088.2c.744.144 1.174.488 1.174 2.264v11.288c0 1.777-.43 2.12-1.174 2.263l-1.088.2v.832c.773-.029 2.12-.086 3.465-.086 1.29 0 2.951.057 3.667.086v-.831l-1.49-.2c-.773-.115-1.174-.487-1.174-2.264v-4.784c.688.057 1.29.057 2.206.057 1.748 3.123 3.41 5.472 4.355 6.56.86 1.032 2.177 1.691 3.839 1.691.487 0 1.003-.086 1.318-.23v-.744c-1.031 0-2.063-.716-2.808-1.518-1.26-1.376-2.95-3.582-4.355-6.074 2.32-.545 4.04-2.722 4.04-4.9 0-3.208-2.492-4.698-5.758-4.698zm-.515 1.29c2.406 0 3.839 1.26 3.839 3.552 0 2.263-1.547 3.782-4.097 3.782-.974 0-1.404-.03-2.063-.086v-7.19c.66-.059 1.547-.059 2.32-.059z"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
+<symbol id="i-antenna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11m-4 10h8M8.5 7.5a5 5 0 0 1 7 0M5.5 4.5a9 9 0 0 1 13 0M12 10h.01"/></symbol>
+<symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10H7zM9.5 2.5v4.5m5-4.5v4.5M9.5 17v4.5m5-4.5v4.5M2.5 9.5H7m-4.5 5H7M17 9.5h4.5M17 14.5h4.5"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7V4h8v3M3 7h18v13H3zM3 12.5l9 3 9-3"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12M8.5 14l-1.5 7 5-3 5 3-1.5-7"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H3v2.5C3 10 5.5 11.5 7 11.5M17 5h4v2.5c0 2.5-2.5 4-4 4M12 14v5m-4 2h8"/></symbol>
+<symbol id="i-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 6.5 3-3a4.5 4.5 0 0 1-5.8 5.8L4.5 16.5a2.1 2.1 0 0 0 3 3l7.2-7.2a4.5 4.5 0 0 0 5.8-5.8l-3 3-2.4-.6z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3.3 2.7 8.7 2.7 12 0v-5M22 9v6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10c0 5.5-7.5 11-7.5 11S4.5 15.5 4.5 10a7.5 7.5 0 0 1 15 0z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h3.5l1.8 4.6-2.3 1.4a11 11 0 0 0 5 5l1.4-2.3L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6zM14 2.5V7.5h5M9 12h7M9 16h5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19.5 8.5a2.8 2.8 0 0 0-4-4L4 16zM13.5 6.5l4 4"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.4 1.4 0 0 0 1.2 2h12.6a1.4 1.4 0 0 0 1.2-2L14 9V3M7 15h10"/></symbol>
+<symbol id="i-robot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14v12H5zM12 4v4M9 13h.01M15 13h.01M9.5 17h5M2 11v5m20-5v5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8.5 3.5v6c0 5-8.5 9.5-8.5 9.5S3.5 17 3.5 12V6zM8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+<symbol id="i-bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20v-6m5.3 6V9m5.4 11V5.5M20 20V3M2 21.5h20"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5zM4 19.5A1.5 1.5 0 0 0 5.5 21H20"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+</defs></svg>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="scroll-progress" aria-hidden="true"></div>
 
-<header class="header"><div class="nav-wrap"><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button><nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Let’s connect</a></nav></div></header>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#home"><span class="brand-name">Tanvir Ahmed Fahim</span></a>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="assets/docs/Tanvir-Ahmed-Fahim-CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+  </div>
+</header>
 
 <main id="main">
-<section class="hero" id="home"><div class="hero-grid container"><div class="hero-copy"><p class="eyebrow intro">Electrical and Electronic Engineer</p><h1>Tanvir<br>Ahmed <em>Fahim</em></h1><p class="hero-description">Exploring antennas, intelligent systems,<br class="desktop-break"> and the next generation of wireless communication.</p><div class="hero-actions" style="flex-wrap:wrap"><a class="button primary" href="#research">Explore my research</a><a class="button secondary" href="Tanvir-Ahmed-Fahim-CV.pdf?v=20261109" download>Download CV</a><a class="button secondary" href="Tanvir-Ahmed-Fahim-CV.pdf?v=20261109" target="_blank" rel="noopener noreferrer">View CV</a></div><div class="hero-links"><a href="https://scholar.google.com/citations?user=vqHgvY0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><path d="M1 8 12 1l11 7-11 7z"></path><path d="M5 12v6c4 4 10 4 14 0v-6l-7 4z"></path></svg>Google Scholar</a><a href="https://orcid.org/0009-0000-4801-7598" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><circle cx="12" cy="12" r="11"></circle><text x="5" y="17" fill="var(--navy)" font-size="14" font-family="Arial" font-weight="bold">iD</text></svg>ORCID</a><a href="https://www.linkedin.com/in/tanvir-ahmed-fahim" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><rect x="1" y="1" width="22" height="22" rx="3"></rect><text x="4" y="18" fill="var(--navy)" font-family="Arial" font-weight="bold" font-size="18">in</text></svg>LinkedIn</a><a href="https://www.researchgate.net/profile/Tanvir-Ahmed-Fahim" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><text x="1" y="20" font-family="Georgia" font-size="23" font-weight="bold">R</text><text x="16" y="9" font-family="Georgia" font-size="10">G</text></svg>ResearchGate</a></div></div><div class="portrait-wrap"><div class="portrait-frame"><img src="portrait.png" width="1254" height="1254" alt="Portrait of Tanvir Ahmed Fahim" fetchpriority="high"><div class="portrait-caption"><span>CUMILLA, BANGLADESH</span><strong>Research. Build. Connect.</strong></div></div><div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div><div class="portrait-label">RF / MICROWAVE / THz</div></div></div><div class="hero-bottom container"><span>ANTENNA DESIGN <b>·</b> MACHINE LEARNING <b>·</b> IoT SYSTEMS</span><a href="#about">Discover more <span aria-hidden="true">↓</span></a></div></section>
 
-<section class="about section container" id="about"><div class="section-label reveal"><svg class="section-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24" style="width:24px;height:24px;max-width:24px;flex-shrink:0"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 22v-3a8 8 0 0 1 16 0v3"></path></svg>01 / ABOUT ME</div><div class="about-grid"><div class="reveal"><h2>Curiosity in research.<br><em>Purpose in engineering.</em></h2><p class="large-text">I work at the intersection of electromagnetic design, intelligent prediction, and connected systems.</p></div><div class="about-copy reveal"><p>I’m Tanvir Ahmed Fahim, completing my B.Sc. in Electrical and Electronic Engineering at Bangladesh Army International University of Science and Technology (BAIUST). My research interests include graphene-based THz antennas, MIMO systems, RF and microwave engineering, and machine learning for antenna performance prediction.</p><p>Alongside research, I develop embedded and IoT projects. My experience in wireless communication with the Bangladesh Army and industrial training at Nagorik TV adds a practical perspective to the systems I study and build.</p><div class="phd-goal"><span class="phd-icon"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M2 8l10-5 10 5-10 5zM6 10v6c3 3 9 3 12 0v-6M22 8v7"></path></svg></span><div><span class="eyebrow">LOOKING AHEAD · PhD ASPIRANT</span><p>I aspire to pursue a PhD in electrical and electronic engineering, with a focus on antennas, advanced wireless systems, and machine learning. I’m interested in doctoral research opportunities that build on my work in THz and MIMO antenna design.</p></div></div><div class="education"><span class="eyebrow">EDUCATION · 2022–2026</span><h3>B.Sc. in Electrical &amp; Electronic Engineering</h3><p>BAIUST · Cumilla, Bangladesh</p><p class="thesis-title"><strong>Thesis:</strong> A Compact Butterfly-Shaped Slot Microstrip MIMO Antenna for High-Performance Wideband THz Applications</p><div class="education-bottom"><strong>3.82<span> / 4.00 CGPA</span></strong></div></div></div></div></section>
-
-<section class="research section" id="research"><div class="container"><div class="section-label reveal"><svg aria-hidden="true" class="section-icon" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" style="width:24px;height:24px;max-width:24px;flex-shrink:0" viewbox="0 0 24 24" width="24"><path d="M12 22V12m-5 10h10M8 8a6 6 0 0 1 8 0M4 4a12 12 0 0 1 16 0M12 10h.01"></path></svg>02 / RESEARCH &amp; PUBLICATIONS</div><div class="section-heading reveal"><h2>Ideas for a more<br/><em>connected world.</em></h2><p>THz antennas, MIMO decoupling, and data-driven performance prediction for emerging wireless systems.</p></div><div class="research-topics reveal"><span>Graphene &amp; THz antennas</span><span>MIMO &amp; isolation</span><span>Machine learning</span><span>6G &amp; IoT</span></div><div class="publication-bar"><div aria-label="Filter publications" class="filters"><button aria-pressed="true" class="active" data-filter="Published">Published <span>05</span></button><button aria-pressed="false" data-filter="Accepted">Accepted <span>04</span></button><button aria-pressed="false" data-filter="Under review">Under review <span>07</span></button></div><span aria-live="polite" class="publication-count" id="publication-count">5 published works</span></div>
-<div class="paper-list">
-  <article class="paper" data-status="Published"><div class="paper-number">01</div><div><div class="paper-meta"><span class="badge">Published</span> Diamond &amp; Related Materials · 2026</div><h3>Machine Learning-Driven Gain Prediction of a High-Performance Dual-Wideband Decoupling-Enhanced Graphene MIMO Antenna for THz Applications</h3><p class="authors"><strong>T. A. Fahim</strong>, M. A. A. Mamun, J. K. Dea, and M. G. Mustafa</p><a class="paper-link" href="https://doi.org/10.1016/j.diamond.2026.114121
-        
-        
-        
-        " rel="noopener noreferrer" target="_blank">DOI: 10.1016/j.diamond.2026.114121
-        
-        
-        
-         span aria-hidden="true">↗</span></a></div></article>
-  <article class="paper" data-status="Published"><div class="paper-number">02</div><div><div class="paper-meta"><span class="badge">Published</span> Discover Internet of Things · 2026</div><h3>Design and Performance Analysis of a PBG Substrate MIMO Antenna with RLC Validation for 6G and IoT Applications</h3><p class="authors"><strong>T. A. Fahim</strong>, M. H. Riad, I. Das, A. Alkhaibari, J. J. Tiang, N. S. S. Singh, and M. A. Haque</p><a class="paper-link" href="https://doi.org/10.1007/s43926-026-00543-z
-        
-        " rel="noopener noreferrer" target="_blank">DOI: 10.1007/s43926-026-00543-z
-        
-         span aria-hidden="true">↗</span></a></div></article>
-  <article class="paper" data-status="Published"><div class="paper-number">03</div><div><div class="paper-meta"><span class="badge">Published</span> Information Systems Engineering and Management · 2026 · pp. 205–218</div><h3>28 GHz Patch Antennas for 5G Wireless Applications: A Comprehensive Review</h3><p class="authors"><strong>T. A. Fahim</strong>, M. S. Rana, N. M. M. Mujahid, and T. Hasan</p><a class="paper-link" href="https://doi.org/10.1007/978-3-032-19196-0_16
-        
-        " rel="noopener noreferrer" target="_blank">DOI: 10.1007/978-3-032-19196-0_16
-        
-         span aria-hidden="true">↗</span></a></div></article>
-  <article class="paper" data-status="Published"><div class="paper-number">04</div><div><div class="paper-meta"><span class="badge">Published</span> IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN 2026)</div><h3>Design of a High Performance Nano Band Microstrip Antenna with Three Rectangular Side Slots for THz Applications</h3><p class="authors"><strong>T. A. Fahim</strong>, M. A. A. Mamun, S. A. Bipul, T. Hasan, and H. Datta</p><a class="paper-link" href="https://doi.org/10.1109/QPAIN69676.2026.11545910
-        
-        " rel="noopener noreferrer" target="_blank">DOI: 10.1109/QPAIN69676.2026.11545910
-        
-         span aria-hidden="true">↗</span></a></div></article>
-  <article class="paper" data-status="Accepted"><div class="paper-number">05</div><div><div class="paper-meta"><span class="badge">Accepted</span> Engineering, Technology &amp; Applied Science Research · Vol. 16, No. 6 · pp. 40550–40559</div><h3>A Compact THz MIMO Antenna with Multi-Resonance and Low Mutual Coupling for High-Speed Communication</h3><p class="authors">M. A. Haque, <strong>T. A. Fahim</strong>, M. H. Riad, J. J. Tiang, and N. S. S. Singh</p><a class="paper-link" href="https://doi.org/10.48084/etasr.18783
-        
-        " rel="noopener noreferrer" target="_blank">DOI: 10.48084/etasr.18783
-        
-         span aria-hidden="true">↗</span></a></div></article>
-  <article class="paper" data-status="Accepted"><div class="paper-number">06</div><div><div class="paper-meta"><span class="badge">Accepted</span> 11th International Conference on Information and Communication Technology for Intelligent Systems (ICTIS 2026)</div><h3>Design of a Compact Modified Inset-Fed Circular and Inverted U-Shaped Patch Antenna for Terahertz Applications</h3><p class="authors"><strong>T. A. Fahim</strong>, M. S. Rana, S. A. Bipul, T. Hasan, N. M. M. Mujahid, and H. Datta</p><a class="paper-link" href="https://doi.org/10.1007/978-3-032-43955-0_4
-        
-        " rel="noopener noreferrer" target="_blank">DOI: 10.1007/978-3-032-43955-0_4
-        
-         span aria-hidden="true">↗</span></a></div></article>
-  <article class="paper" data-status="Published"><div class="paper-number">07</div><div><div class="paper-meta"><span class="badge">Published</span> 2024 IEEE 3rd International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON) · Dhaka, Bangladesh · Nov. 2024 · pp. 224–229</div><h3>Enhancing Power Grid Reliability in Bangladesh: An IoT-Based Approach to Transmission Line Fault Detection</h3><p class="authors">M. N. Alam, M. Z. H. Buiyan, M. A. A. H. Anik, F. Tanvir, and <strong>T. A. Fahim</strong></p><a class="paper-link" href="https://doi.org/10.1109/RAAICON64172.2024.10928383
-        
-        " rel="noopener noreferrer" target="_blank">DOI: 10.1109/RAAICON64172.2024.10928383
-        
-         span aria-hidden="true">↗</span></a></div></article>
-  <article class="paper" data-status="Accepted"><div class="paper-number">08</div><div><div class="paper-meta"><span class="badge">Accepted</span> 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors</div><h3>A Dual-Band High-Gain Multiresonance Graphene Based THz Antenna for Future 6G Applications</h3><p class="authors"><strong>T. A. Fahim</strong>, M. A. A. Mamun, J. K. Dea, and N. J. Sumaiya</p><span class="pending">Accepted for publication</span></div></article>
-  <article class="paper" data-status="Accepted"><div class="paper-number">09</div><div><div class="paper-meta"><span class="badge">Accepted</span> 2nd International Conference on Advances in Computing, Communication, Electrical, and Smart Systems (iCACCESS 2026)</div><h3>Isolation-Wall Integrated Graphene THz MIMO Antenna with Wideband and High-Diversity Performance for 6G Applications</h3><p class="authors"><strong>T. A. Fahim</strong>, M. A. A. Mamun, M. G. Mustafa, and M. A. Haque</p><span class="pending">Accepted for publication</span></div></article>
-  <article class="paper" data-status="Under review"><div class="paper-number">10</div><div><div class="paper-meta"><span class="badge">Under review</span> Array</div><h3>A Novel Clustered-Slot THz Multi-Element Radiator with Circuit Validation and Hybrid Learning for UAV-Assisted 6G Smart Cities</h3><p class="authors"><strong>T. A. Fahim</strong>, M. H. Riad, J. J. Tiang, N. S. S. Singh, and M. A. Haque</p><span class="pending">Manuscript under peer review</span></div></article>
-  <article class="paper" data-status="Under review"><div class="paper-number">11</div><div><div class="paper-meta"><span class="badge">Under review</span> Engineering Reports</div><h3>ML/ DL Assisted Design of a Flower-Shaped Two-Port Antenna for 6G IoT Applications with ECM Validation</h3><p class="authors">M. A. Haque, <strong>T. A. Fahim</strong>, M. H. Riad, J. J. Tiang, N. S. S. Singh, Md. M. Islam, M. R. Rashel, and M. Tlemcani</p><span class="pending">Manuscript under peer review</span></div></article>
-  <article class="paper" data-status="Under review"><div class="paper-number">12</div><div><div class="paper-meta"><span class="badge">Under review</span> Scientific Reports</div><h3>Compact Multiresonant Graphene-Based THz Antenna with RLC Circuit Validation and ML-Assisted Efficiency Prediction for Advanced Wireless Applications</h3><p class="authors"><strong>T. A. Fahim</strong>, M. A. A. Mamun, J. K. Dea, and M. G. Mustafa</p><span class="pending">Manuscript under peer review</span></div></article>
-  <article class="paper" data-status="Under review"><div class="paper-number">13</div><div><div class="paper-meta"><span class="badge">Under review</span> SN Computer Science</div><h3>Design and Multi-Level Validation of a Penta-Slot Graphene THz MIMO Antenna Using RLC Circuit Modeling and Hybrid Machine Learning</h3><p class="authors">M. A. Haque, <strong>T. A. Fahim</strong>, M. H. Riad, J.-J. Tiang, and N. S. S. Singh</p><span class="pending">Manuscript under peer review</span></div></article>
-  <article class="paper" data-status="Under review"><div class="paper-number">14</div><div><div class="paper-meta"><span class="badge">Under review</span> Results in Optics</div><h3>High-Performance Quad-Resonant THz MIMO Antenna with Twin Decoupling Walls for Short-Range Industrial IoT Applications</h3><p class="authors">M. A. Haque, <strong>T. A. Fahim</strong>, M. H. Riad, Md. S. Mahmud, J. J. Tiang, and N. S. S. Singh</p><span class="pending">Manuscript under peer review</span></div></article>
-  <article class="paper" data-status="Under review"><div class="paper-number">15</div><div><div class="paper-meta"><span class="badge">Under review</span> Measurement</div><h3>Super-Wideband Graphene-Based THz MIMO Antenna with Machine-Learning-Based Performance Prediction for IoT- and IoNT-Enabled 6G Smart Cities</h3><p class="authors"><strong>T. A. Fahim</strong>, M. G. Mustafa, M. S. Uddin, J. K. Dea, and K. R. U. Rahman</p><span class="pending">Manuscript under peer review</span></div></article>
-  <article class="paper" data-status="Under review"><div class="paper-number">16</div><div><div class="paper-meta"><span class="badge">Under review</span> PLOS One</div><h3>A UWB Dual-Port Nested-Hexagonal THz Antenna for Contactless Intra-Satellite Communication</h3><p class="authors"><strong>T. A. Fahim</strong>, K. R. U. Rahman, and M. G. Mustafa</p><span class="pending">Manuscript under peer review</span></div></article>
-</div>
-<div class="research-footer"><a href="https://www.researchgate.net/profile/Tanvir-Ahmed-Fahim" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="social-icon" fill="currentColor" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0" viewbox="0 0 24 24" width="21"><text font-family="Georgia" font-size="23" font-weight="bold" x="1" y="20">R</text><text font-family="Georgia" font-size="10" x="16" y="9">G</text></svg>Visit ResearchGate</a></div></div></section>
-
-<section class="section container" id="projects"><div class="section-label reveal"><svg class="section-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24" style="width:24px;height:24px;max-width:24px;flex-shrink:0"><path d="M6 6h12v12H6zM9 1v5m6-5v5M9 18v5m6-5v5M1 9h5m-5 6h5m12-6h5m-5 6h5"></path></svg>03 / ENGINEERING PROJECTS</div><div class="section-heading reveal"><h2>From an idea<br><em>to a working system.</em></h2><p>Hands-on work across embedded systems, robotics, power monitoring, and signal processing.</p></div><div class="projects-grid"><article class="project reveal"><div class="gallery project-gallery "><a class="gallery-cover" href="health-prototype.jpeg" data-gallery="health" data-index="0" aria-label="Open ESP32 health-monitoring prototype"><img src="health-prototype.jpeg" alt="ESP32 health-monitoring prototype" loading="lazy" decoding="async"><span class="gallery-open">View 3 figures <span aria-hidden="true">↗</span></span></a><div class="gallery-thumbs"><a href="health-prototype.jpeg" data-gallery="health" data-index="0" aria-label="Open ESP32 health-monitoring prototype"><img src="health-prototype.jpeg" alt="ESP32 health-monitoring prototype" loading="lazy" decoding="async"></a><a href="health-dashboard.jpeg" data-gallery="health" data-index="1" aria-label="Open Blynk EEG and SpO₂ monitoring dashboard"><img src="health-dashboard.jpeg" alt="Blynk EEG and SpO₂ monitoring dashboard" loading="lazy" decoding="async"></a><a href="health-wiring.jpeg" data-gallery="health" data-index="2" aria-label="Open ESP32, MAX30100, EEG sensor and OLED wiring"><img src="health-wiring.jpeg" alt="ESP32, MAX30100, EEG sensor and OLED wiring" loading="lazy" decoding="async"></a></div></div><div class="project-top"><span>01</span><span>JUL 2026</span></div><p class="eyebrow">Connected healthcare</p><h3>ESP32-Based Multimodal Health Monitoring</h3><p>Integrated a MAX30100 pulse-oximeter, three-electrode EEG sensor and OLED display for physiological-signal acquisition, with remote monitoring through Blynk.</p><div class="project-tags">ESP32 · IoT · Biomedical instrumentation</div></article><article class="project reveal"><div class="gallery project-gallery "><a class="gallery-cover" href="robot-field-test.jpeg" data-gallery="robot" data-index="0" aria-label="Open Pipe inspection robot — field testing"><img src="robot-field-test.jpeg" alt="Pipe inspection robot — field testing" loading="lazy" decoding="async"><span class="gallery-open">View 3 figures <span aria-hidden="true">↗</span></span></a><div class="gallery-thumbs"><a href="robot-field-test.jpeg" data-gallery="robot" data-index="0" aria-label="Open Pipe inspection robot — field testing"><img src="robot-field-test.jpeg" alt="Pipe inspection robot — field testing" loading="lazy" decoding="async"></a><a href="robot-in-pipe.jpeg" data-gallery="robot" data-index="1" aria-label="Open Wall-press robot inside a pipeline"><img src="robot-in-pipe.jpeg" alt="Wall-press robot inside a pipeline" loading="lazy" decoding="async"></a><a href="robot-components.jpeg" data-gallery="robot" data-index="2" aria-label="Open Robot components and sensor layout"><img src="robot-components.jpeg" alt="Robot components and sensor layout" loading="lazy" decoding="async"></a></div></div><div class="project-top"><span>02</span><span>JAN 2025</span></div><p class="eyebrow">Robotics &amp; control</p><h3>Advanced Pipe Inspection Robot</h3><p>Designed a wall-press mechanism, sensor suite and adaptive control system to navigate pipeline infrastructure and transmit inspection data in real time.</p><div class="project-tags">Control systems · Navigation · Robotics</div></article><article class="project reveal"><div class="gallery project-gallery "><a class="gallery-cover" href="parking-perspective.jpeg" data-gallery="parking" data-index="0" aria-label="Open Smart car parking — complete prototype"><img src="parking-perspective.jpeg" alt="Smart car parking — complete prototype" loading="lazy" decoding="async"><span class="gallery-open">View 3 figures <span aria-hidden="true">↗</span></span></a><div class="gallery-thumbs"><a href="parking-perspective.jpeg" data-gallery="parking" data-index="0" aria-label="Open Smart car parking — complete prototype"><img src="parking-perspective.jpeg" alt="Smart car parking — complete prototype" loading="lazy" decoding="async"></a><a href="parking-overhead.jpeg" data-gallery="parking" data-index="1" aria-label="Open Parking layout and control electronics"><img src="parking-overhead.jpeg" alt="Parking layout and control electronics" loading="lazy" decoding="async"></a><a href="parking-gate.jpeg" data-gallery="parking" data-index="2" aria-label="Open Automated entrance gate and display"><img src="parking-gate.jpeg" alt="Automated entrance gate and display" loading="lazy" decoding="async"></a></div></div><div class="project-top"><span>03</span><span>DEC 2024</span></div><p class="eyebrow">Embedded systems</p><h3>Smart Car Parking System</h3><p>Developed automated gate control and occupancy monitoring using IR obstacle sensors, servo motors and LED indicators.</p><div class="project-tags">Microcontrollers · IR sensors · System design</div></article><article class="project reveal"><div class="gallery project-gallery "><a class="gallery-cover" href="fault-prototype.png" data-gallery="fault" data-index="0" aria-label="Open Transmission line fault-detection prototype"><img src="fault-prototype.png" alt="Transmission line fault-detection prototype" loading="lazy" decoding="async"><span class="gallery-open">View 3 figures <span aria-hidden="true">↗</span></span></a><div class="gallery-thumbs"><a href="fault-prototype.png" data-gallery="fault" data-index="0" aria-label="Open Transmission line fault-detection prototype"><img src="fault-prototype.png" alt="Transmission line fault-detection prototype" loading="lazy" decoding="async"></a><a href="fault-system.png" data-gallery="fault" data-index="1" aria-label="Open Sensor network and observation system"><img src="fault-system.png" alt="Sensor network and observation system" loading="lazy" decoding="async"></a><a href="fault-block-diagram.png" data-gallery="fault" data-index="2" aria-label="Open Fault-detection system block diagram"><img src="fault-block-diagram.png" alt="Fault-detection system block diagram" loading="lazy" decoding="async"></a></div></div><div class="project-top"><span>04</span><span>OCT 2024</span></div><p class="eyebrow">Power &amp; communication</p><h3>Transmission Line Fault Detection</h3><p>Designed a system combining sensor data, GPS fault localization, GSM alerts and Wi-Fi monitoring for transmission line fault detection.</p><div class="project-tags">GPS · GSM · IoT</div></article><article class="project reveal"><div class="gallery project-gallery diagram-gallery"><a class="gallery-cover" href="fir-brain-results.jpeg" data-gallery="fir" data-index="0" aria-label="Open FIR and Sobel filtering — brain image results"><img src="fir-brain-results.jpeg" alt="FIR and Sobel filtering — brain image results" loading="lazy" decoding="async"><span class="gallery-open">View 3 figures <span aria-hidden="true">↗</span></span></a><div class="gallery-thumbs"><a href="fir-brain-results.jpeg" data-gallery="fir" data-index="0" aria-label="Open FIR and Sobel filtering — brain image results"><img src="fir-brain-results.jpeg" alt="FIR and Sobel filtering — brain image results" loading="lazy" decoding="async"></a><a href="fir-tank-results.jpeg" data-gallery="fir" data-index="1" aria-label="Open FIR and Sobel filtering — tank image results"><img src="fir-tank-results.jpeg" alt="FIR and Sobel filtering — tank image results" loading="lazy" decoding="async"></a><a href="fir-workflow.jpeg" data-gallery="fir" data-index="2" aria-label="Open Noise reduction and edge-detection workflow"><img src="fir-workflow.jpeg" alt="Noise reduction and edge-detection workflow" loading="lazy" decoding="async"></a></div></div><div class="project-top"><span>05</span><span>AUG 2024</span></div><p class="eyebrow">Digital signal processing</p><h3>FIR Filters for Image Processing</h3><p>Implemented FIR filtering techniques in MATLAB for noise reduction and edge detection in image processing applications.</p><div class="project-tags">MATLAB · DSP · Filter design</div></article></div></section>
-
-<section class="experience section" id="experience">
-  <div class="container">
-    <div class="section-label reveal">
-      <svg class="section-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24" style="width:24px;height:24px;max-width:24px;flex-shrink:0"><path d="M8 7V3h8v4M3 7h18v14H3zM3 12l9 3 9-3"></path></svg>
-      04 / EXPERIENCE
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1 class="anim" style="--d:0ms">Tanvir Ahmed Fahim</h1>
+      <p class="hero-role anim" style="--d:90ms">Electrical and Electronic Engineer</p>
+      <p class="hero-lead anim" style="--d:170ms">My research focuses on THz and MIMO antenna design, RF and microwave engineering, and machine learning for antenna performance prediction. I am seeking PhD opportunities in these areas.</p>
+      <ul class="hero-facts anim" style="--d:250ms">
+        <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cap"/></svg>B.Sc. in EEE, BAIUST</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>CGPA 3.82/4.00, first in class</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Cumilla, Bangladesh</li>
+      </ul>
+      <div class="hero-actions anim" style="--d:330ms">
+        <a class="btn btn-primary" href="#research">View publications</a>
+        <a class="btn btn-ghost" href="assets/docs/Tanvir-Ahmed-Fahim-CV.pdf" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-doc"/></svg>View CV</a>
+        <a class="btn btn-ghost" href="assets/docs/Tanvir-Ahmed-Fahim-CV.pdf" download><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>Download CV</a>
+      </div>
+      <ul class="hero-profiles anim" style="--d:410ms" aria-label="Academic profiles">
+        <li><a href="https://scholar.google.com/citations?user=vqHgvY0AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="logo logo-scholar" aria-hidden="true" focusable="false"><use href="#i-scholar"/></svg>Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0000-4801-7598" target="_blank" rel="noopener"><svg class="logo logo-orcid" aria-hidden="true" focusable="false"><use href="#i-orcid"/></svg>ORCID</a></li>
+        <li><a href="https://www.researchgate.net/profile/Tanvir-Ahmed-Fahim" target="_blank" rel="noopener"><svg class="logo logo-researchgate" aria-hidden="true" focusable="false"><use href="#i-researchgate"/></svg>ResearchGate</a></li>
+        <li><a href="https://www.linkedin.com/in/tanvir-ahmed-fahim" target="_blank" rel="noopener"><svg class="logo logo-linkedin" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+      </ul>
     </div>
-    <div class="experience-grid">
-      <div class="reveal">
-        <h2>Engineering skills.<br><em>Real-world perspective.</em></h2>
-        <p class="experience-intro">Broadcasting, field communications, and service have shaped how I approach teamwork and technical problems.</p>
-        <a class="text-link" href="Tanvir-Ahmed-Fahim-Resume.pdf" download>Download professional résumé</a>
 
-        <!-- Bangladesh Army Gallery: New Portrait First -->
-        <div class="gallery service-gallery">
-          <a class="gallery-cover" href="army-new-photo.png" data-gallery="army" data-index="0" aria-label="Open Bangladesh Army Signals service portrait">
-            <img src="army-new-photo.png" alt="Bangladesh Army Signals service portrait with white background" loading="lazy" decoding="async">
-            <span class="gallery-open">View 3 figures <span aria-hidden="true">↗</span></span>
-          </a>
-          <div class="gallery-thumbs">
-            <a href="army-new-photo.png" data-gallery="army" data-index="0" aria-label="Open Bangladesh Army Signals service portrait">
-              <img src="army-new-photo.png" alt="Bangladesh Army Signals service portrait" loading="lazy" decoding="async">
-            </a>
-            <a href="army-portrait.png" data-gallery="army" data-index="1" aria-label="Open Bangladesh Army service photo">
-              <img src="army-portrait.png" alt="Bangladesh Army service photo" loading="lazy" decoding="async">
-            </a>
-            <a href="retirement-card-redacted.png" data-gallery="army" data-index="2" aria-label="Open retirement card with personal identifiers redacted">
-              <img src="retirement-card-redacted.png" alt="Retirement card with personal identifiers redacted" loading="lazy" decoding="async">
-            </a>
-          </div>
+    <div class="hero-visual anim" style="--d:150ms">
+      <div class="radiation" aria-hidden="true">
+        <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+        <span class="orbit o1"><i></i></span><span class="orbit o2"><i></i></span>
+      </div>
+      <figure class="portrait">
+        <img src="assets/img/profile/portrait.jpg" width="1000" height="1000" alt="Portrait of Tanvir Ahmed Fahim" fetchpriority="high">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="stats-wrap" aria-label="Highlights">
+  <div class="container">
+    <ul class="stats">
+      <li data-reveal style="--d:0ms"><strong data-count="3.82" data-decimals="2">3.82</strong><span>CGPA out of 4.00</span></li>
+      <li data-reveal style="--d:80ms"><strong>1<sup>st</sup></strong><span>Class position, EEE</span></li>
+      <li data-reveal style="--d:160ms"><strong data-count="16">16</strong><span>Research papers</span></li>
+      <li data-reveal style="--d:240ms"><strong data-count="9">9</strong><span>Published or accepted</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>About</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-bio" data-reveal>
+        <div class="prose">
+          <p>I'm Tanvir Ahmed Fahim, an Electrical and Electronic Engineer from Bangladesh Army International University of Science and Technology (BAIUST), Cumilla. During my B.Sc. (2022 to 2026) I earned a CGPA of 3.82 out of 4.00 and the first position in my class. My research interests include graphene-based THz antennas, MIMO systems, RF and microwave engineering, and machine learning for antenna performance prediction.</p>
+          <p>My recent work covers compact MIMO antennas with low mutual coupling, decoupling structures and isolation walls, equivalent RLC circuit models for validating antenna behaviour, and machine-learning models that predict gain and efficiency from design parameters.</p>
+          <p>Alongside research, I develop embedded and IoT projects. My experience in wireless communication with the Bangladesh Army and my industrial training at Nagorik TV give me a practical perspective on the systems I study and build.</p>
         </div>
       </div>
 
-      <div class="timeline">
-        <article class="reveal">
-          <div class="timeline-date">SEPTEMBER 2026 · DHAKA</div>
-          <h3>Industrial Trainee</h3>
-          <h4>Nagorik TV</h4>
-          <p>Gained exposure to studio production, control rooms, content management, and RF transmission, following the broadcast workflow from ingest and editing to master control and transmission.</p>
+      <article class="edu-card" data-reveal>
+        <div class="edu-top"><h3>Education</h3><span class="edu-years">Oct 2022 to Nov 2026</span></div>
+        <p class="edu-degree">B.Sc. in Electrical and Electronic Engineering</p>
+        <p class="edu-school">Bangladesh Army International University of Science and Technology (BAIUST), Cumilla, Bangladesh</p>
+        <div class="edu-scores">
+          <div><strong>3.82</strong><span>CGPA out of 4.00</span></div>
+          <div><strong>1<sup>st</sup></strong><span>Class position</span></div>
+        </div>
+        <p class="edu-line"><span>Dean's Award List</span></p>
+        <p class="edu-line"><b>Emphasis:</b> RF and microwave engineering, antenna design, applied electromagnetics and wireless communication.</p>
+        <p class="edu-thesis"><b>Undergraduate thesis</b>A Compact Butterfly-Shaped Slot Microstrip MIMO Antenna for High-Performance Wideband THz Applications</p>
+      </article>
+    </div>
 
-          <!-- Nagorik TV Gallery: Certificate + Two New Photos -->
-          <div class="gallery document-gallery nagorik-gallery">
-            <a class="gallery-cover" href="nagorik-certificate.png" data-gallery="nagorik" data-index="0" aria-label="Open Nagorik TV internship certificate · September 2026">
-              <img src="nagorik-certificate.png" alt="Nagorik TV internship certificate · September 2026" loading="lazy" decoding="async">
-              <span class="gallery-open">View 3 items <span aria-hidden="true">↗</span></span>
-            </a>
-            <div class="gallery-thumbs">
-              <a href="nagorik-certificate.png" data-gallery="nagorik" data-index="0" aria-label="Open Nagorik TV internship certificate · September 2026">
-                <img src="nagorik-certificate.png" alt="Nagorik TV internship certificate · September 2026" loading="lazy" decoding="async">
-              </a>
-              <a href="nagorik-photo-1.png" data-gallery="nagorik" data-index="1" aria-label="Open Nagorik TV rooftop satellite antennas">
-                <img src="nagorik-photo-1.png" alt="Nagorik TV industrial training at rooftop satellite antennas" loading="lazy" decoding="async">
-              </a>
-              <a href="nagorik-photo-2.png" data-gallery="nagorik" data-index="2" aria-label="Open additional Nagorik TV industrial training photo">
-                <img src="nagorik-photo-2.png" alt="Nagorik TV industrial training photograph" loading="lazy" decoding="async">
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <article class="reveal">
-          <div class="timeline-date">OCT 2020 – MAY 2021 · COX’S BAZAR</div>
-          <h3>Wireless Operator</h3>
-          <h4>Field Intelligence Unit · Bangladesh Army</h4>
-          <p>Operated secure wireless communication systems and maintained reliable communication between teams while following operational protocols.</p>
-        </article>
-
-        <article class="reveal">
-          <div class="timeline-date">JUL 2019 – APR 2022 · BANGLADESH</div>
-          <h3>Soldier</h3>
-          <h4>Bangladesh Army</h4>
-          <p>Served in operational roles, developing discipline, teamwork, responsibility, and the ability to work effectively under pressure.</p>
-        </article>
+    <div class="about-row">
+      <div class="interests" data-reveal>
+        <h3>Research interests</h3>
+        <ul>
+          <li>Antenna design and applied electromagnetics</li>
+          <li>Graphene-based and THz antennas</li>
+          <li>mmWave and THz technologies for 5G and 6G</li>
+          <li>MIMO antennas and isolation techniques</li>
+          <li>RF and high-frequency circuit modelling</li>
+          <li>Machine-learning-assisted antenna optimization</li>
+          <li>Next-generation wireless and IoT systems</li>
+          <li>Embedded and IoT system design</li>
+        </ul>
+      </div>
+      <div class="goal" data-reveal>
+        <h3>Graduate study</h3>
+        <p class="justify">I aspire to pursue a PhD in Electrical and Electronic Engineering with a focus on antennas, advanced wireless systems and machine learning. I am interested in doctoral research that builds on my work in THz and MIMO antenna design.</p>
+        <div class="goal-actions">
+          <a class="btn btn-primary" href="assets/docs/Tanvir-Ahmed-Fahim-CV.pdf" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-doc"/></svg>View CV</a>
+          <a class="btn btn-ghost" href="#contact"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>Contact me</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section container" id="skills"><div class="section-label reveal"><svg class="section-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24" style="width:24px;height:24px;max-width:24px;flex-shrink:0"><path d="m4 20 6-6m4-4 6-6M5 3l4 4-2 2-4-4v5l11 11 7-7L10 3z"></path></svg>05 / TOOLS &amp; COMMUNITY</div><div class="section-heading reveal"><h2>The tools I use.<br><em>The teams I grow with.</em></h2></div><div class="skills-grid"><article class="skill-group reveal tool-card teal" style="--entry-delay:0ms"><div class="tool-card-top"><span class="tool-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M12 21V11m-4 10h8M8 8a6 6 0 0 1 8 0M4 4a12 12 0 0 1 16 0M12 9h.01"></path></svg></span><span class="tool-category">SIMULATE</span><span class="tool-number">01</span></div><h3>Electromagnetics &amp; simulation</h3><p class="tool-description">Model electromagnetic behavior and explore antenna performance.</p><div class="chips"><span><b class="tool-mark" aria-hidden="true">EM</b>CST Studio Suite</span><span><b class="tool-mark" aria-hidden="true">HF</b>HFSS</span><span><b class="tool-mark" aria-hidden="true">Co</b>COMSOL</span><span><b class="tool-mark" aria-hidden="true">RF</b>ADS</span></div></article><article class="skill-group reveal tool-card blue" style="--entry-delay:80ms"><div class="tool-card-top"><span class="tool-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="m8 5-6 7 6 7m8-14 6 7-6 7M14 3l-4 18"></path></svg></span><span class="tool-category">PROGRAM</span><span class="tool-number">02</span></div><h3>Programming &amp; embedded</h3><p class="tool-description">Connect computation, signal processing and embedded hardware.</p><div class="chips"><span><b class="tool-mark" aria-hidden="true">Py</b>Python</span><span><b class="tool-mark" aria-hidden="true">M</b>MATLAB</span><span><b class="tool-mark" aria-hidden="true">C</b>C</span><span><b class="tool-mark" aria-hidden="true">∞</b>Arduino</span><span><b class="tool-mark" aria-hidden="true">S</b>Simulink</span></div></article><article class="skill-group reveal tool-card amber" style="--entry-delay:160ms"><div class="tool-card-top"><span class="tool-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M6 6h12v12H6zM9 1v5m6-5v5M9 18v5m6-5v5M1 9h5m-5 6h5m12-6h5m-5 6h5"></path></svg></span><span class="tool-category">DESIGN</span><span class="tool-number">03</span></div><h3>Circuit &amp; mechanical design</h3><p class="tool-description">Move between circuit analysis and mechanical design.</p><div class="chips"><span><b class="tool-mark" aria-hidden="true">LT</b>LTSpice</span><span><b class="tool-mark" aria-hidden="true">PS</b>PSpice</span><span><b class="tool-mark" aria-hidden="true">Pr</b>Proteus</span><span><b class="tool-mark" aria-hidden="true">PS</b>PSCAD</span><span><b class="tool-mark" aria-hidden="true">SW</b>SolidWorks</span><span><b class="tool-mark" aria-hidden="true">A</b>AutoCAD</span></div></article><article class="skill-group reveal tool-card violet" style="--entry-delay:240ms"><div class="tool-card-top"><span class="tool-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M4 3h12l4 4v14H4zM15 3v5h5M8 12h8M8 16h5"></path></svg></span><span class="tool-category">COMMUNICATE</span><span class="tool-number">04</span></div><h3>Research &amp; communication</h3><p class="tool-description">Turn research results into clear figures, manuscripts and presentations.</p><div class="chips"><span><b class="tool-mark" aria-hidden="true">TeX</b>LaTeX</span><span><b class="tool-mark" aria-hidden="true">O</b>Origin</span><span><b class="tool-mark" aria-hidden="true">Σ</b>SigmaPlot</span><span><b class="tool-mark" aria-hidden="true">V</b>Visio</span><span><b class="tool-mark" aria-hidden="true">Tx</b>Technical writing</span><span><b class="tool-mark" aria-hidden="true">P</b>Presentations</span></div></article></div><div class="community-grid"><div class="leadership-panel reveal"><p class="eyebrow">COLLABORATION &amp; RESPONSIBILITY</p><h3 class="minor-heading">Leadership &amp; Service</h3><p class="community-intro">Working with student organizations and service groups has shaped my approach to leadership, teamwork and shared responsibility.</p><article class="leadership-card teal"><span class="leadership-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M4 18v-5m8 5V6m8 12V3M2 21h20"></path></svg></span><div><h4>IEEE BAIUST Student Branch</h4><p class="leadership-role">Senior Executive Member · 2024–2025</p><p class="leadership-description">Contributed to branch activities and supported the planning and coordination of academic and professional initiatives. Collaborated with fellow members to encourage student participation.</p></div></article><article class="leadership-card blue"><span class="leadership-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M5 7h14v13H5zM12 3v4M9 12h.01M15 12h.01M9 16h6M2 10v7m20-7v7"></path></svg></span><div><h4>BAIUST Robotics Society</h4><p class="leadership-role">General Secretary · 2024–2025</p><p class="leadership-description">Coordinated society activities, technical events and student engagement initiatives. Worked with the team to organize programs, manage responsibilities and promote robotics learning.</p></div></article><article class="leadership-card amber"><span class="leadership-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M12 2l9 4v6c0 5-9 10-9 10S3 17 3 12V6zM8 12l3 3 5-6"></path></svg></span><div><h4>Bangladesh National Cadet Corps</h4><p class="leadership-role">Cadet · FGC Platoon</p><p class="leadership-description">Participated in cadet training and organizational activities, developing discipline, teamwork, leadership and a strong sense of responsibility.</p></div></article><article class="leadership-card violet"><span class="leadership-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M12 3v18M12 12C3 14 3 5 7 5c3 0 5 7 5 7ZM12 12c9 2 9-7 5-7-3 0-5 7-5 7ZM7 19h10"></path></svg></span><div><h4>Shaheen Academy Scouts</h4><p class="leadership-role">Scout Member</p><p class="leadership-description">Took part in scouting activities, parade drills, community service and team programs, strengthening teamwork, discipline and social responsibility.</p></div></article></div><div class="recognition-panel reveal"><span class="recognition-symbol"><svg width="28" height="28" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;flex-shrink:0"><path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H3v3c0 3 4 4 4 4m10-7h4v3c0 3-4 4-4 4M12 14v6m-5 1h10"></path></svg></span><h3 class="minor-heading">Selected recognition</h3><div class="compact-row"><strong>Best Poster Award</strong><span>BAIUST Inter-Department Poster Presentation · 2025</span></div><div class="compact-row"><strong>Best Soldier Award</strong><span>9 Signals Battalion · 2021</span></div><div class="compact-row"><strong>VC List Merit Tuition Waiver</strong><span>Academic excellence · 1st–4th and 6th–7th semesters</span></div></div></div><div class="award-feature reveal"><div><p class="eyebrow">RECOGNITION · BAIUST</p><h3>Best Poster Award</h3><p>A Butterfly-Shaped Slot Microstrip Patch Antenna: Design, Simulation, and Performance Assessment for Multiband Terahertz Application.</p><p class="award-date">Poster Presentation Competition · Fall 2025</p></div><div class="gallery "><a class="gallery-cover" href="poster-presentation.jpeg" data-gallery="awards" data-index="0" aria-label="Open Poster presentation · BAIUST, Fall 2025"><img src="poster-presentation.jpeg" alt="Poster presentation · BAIUST, Fall 2025" loading="lazy" decoding="async"><span class="gallery-open">View 3 figures <span aria-hidden="true">↗</span></span></a><div class="gallery-thumbs"><a href="poster-presentation.jpeg" data-gallery="awards" data-index="0" aria-label="Open Poster presentation · BAIUST, Fall 2025"><img src="poster-presentation.jpeg" alt="Poster presentation · BAIUST, Fall 2025" loading="lazy" decoding="async"></a><a href="award-ceremony.jpeg" data-gallery="awards" data-index="1" aria-label="Open Best Poster Award presentation ceremony"><img src="award-ceremony.jpeg" alt="Best Poster Award presentation ceremony" loading="lazy" decoding="async"></a><a href="poster-award.jpeg" data-gallery="awards" data-index="2" aria-label="Open Best Poster Award certificate · 8 December 2025"><img src="poster-award.jpeg" alt="Best Poster Award certificate · 8 December 2025" loading="lazy" decoding="async"></a></div></div></div></section>
+<section class="section section-tint" id="research">
+  <div class="container">
+    <div class="section-head split" data-reveal>
+      <div>
+        <h2>Research and Publications</h2>
+      </div>
+      <p>THz antennas, MIMO decoupling, and data-driven performance prediction for emerging wireless systems.</p>
+    </div>
 
-<section class="contact section" id="contact"><div class="container"><div class="section-label reveal"><svg class="section-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24" style="width:24px;height:24px;max-width:24px;flex-shrink:0"><path d="M2 5h20v14H2zM2 5l10 8L22 5"></path></svg>06 / GET IN TOUCH</div><div class="contact-grid"><div class="reveal"><h2>Let’s connect.<br><em>Let’s create something.</em></h2><p>For research conversations, engineering opportunities, or a shared technical interest, I’d be glad to hear from you.</p><a class="email-link" href="mailto:tanvirahmedfahim.baiust@gmail.com">tanvirahmedfahim.baiust@gmail.com</a><button class="copy-email" type="button">Copy email</button><span class="copy-status" role="status"></span><address class="contact-address"><svg class="location-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" width="24" height="24" style="width:24px;height:24px;max-width:24px;flex-shrink:0"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span class="address-text">Birsreshto Captain Jahangir Hall,<br>Cumilla 3501, Bangladesh</span></address></div><div class="contact-links reveal"><a href="https://www.linkedin.com/in/tanvir-ahmed-fahim" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><rect x="1" y="1" width="22" height="22" rx="3"></rect><text x="4" y="18" fill="var(--navy)" font-family="Arial" font-weight="bold" font-size="18">in</text></svg>LinkedIn <span>Professional profile ↗</span></a><a href="https://scholar.google.com/citations?user=vqHgvY0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><path d="M1 8 12 1l11 7-11 7z"></path><path d="M5 12v6c4 4 10 4 14 0v-6l-7 4z"></path></svg>Google Scholar <span>Research publications ↗</span></a><a href="https://www.researchgate.net/profile/Tanvir-Ahmed-Fahim" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><text x="1" y="20" font-family="Georgia" font-size="23" font-weight="bold">R</text><text x="16" y="9" font-family="Georgia" font-size="10">G</text></svg>ResearchGate <span>Research network ↗</span></a><a href="https://orcid.org/0009-0000-4801-7598" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><circle cx="12" cy="12" r="11"></circle><text x="5" y="17" fill="var(--navy)" font-size="14" font-family="Arial" font-weight="bold">iD</text></svg>ORCID <span>0009-0000-4801-7598 ↗</span></a><a href="https://www.facebook.com/Tanvir.Ahmed.FAHIM.30" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><path d="M14 23V13h3l.5-4H14V7c0-1 .3-2 2-2h2V1h-3c-4 0-6 2-6 6v2H6v4h3v10z"></path></svg>Facebook <span>Personal profile ↗</span></a><a href="https://wa.me/8801816741713" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" width="21" height="21" style="width:21px;height:21px;max-width:21px;flex-shrink:0"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M21 11.5A9.5 9.5 0 0 1 7 20l-5 2 1.5-5A9.5 9.5 0 1 1 21 11.5Z"></path><path d="M8 6c-3 1-1 5 2 8s6 4 8 1l-3-2-2 1-3-3 1-2z"></path></svg>WhatsApp <span>+880 1816-741713 ↗</span></a></div></div><section class="message-section" aria-labelledby="message-title"><div><p class="eyebrow">START A CONVERSATION</p><h3 id="message-title">Send me a message.</h3><p>Have a research question or an opportunity in mind? Tell me a little about it.</p></div><form class="message-form" action="https://formsubmit.co/tanvirahmedfahim.baiust@gmail.com" method="POST"><input type="hidden" name="_subject" value="New message from your portfolio"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://fahim131013.github.io/thanks.html"><input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="form-row"><label>Your name<input name="name" required autocomplete="name" maxlength="100" placeholder="Full name"></label><label>Your email<input type="email" name="email" required autocomplete="email" maxlength="254" placeholder="you@example.com"></label></div><label>Subject<input name="subject" required maxlength="160" placeholder="What would you like to discuss?"></label><label>Message<textarea name="message" required minlength="10" maxlength="5000" rows="5" placeholder="Write your message here…"></textarea></label><p class="form-note">Your name, email and message are sent through <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a> so I can reply by email.</p><button class="button primary" type="submit">Send message <span aria-hidden="true">↗</span></button></form></section><footer><p>© <span id="year">2026</span> Tanvir Ahmed Fahim</p><a href="#home">Back to top ↑</a></footer></div></section>
+    <ul class="topics" data-reveal>
+      <li>Graphene and THz antennas</li><li>MIMO and isolation</li><li>RLC circuit validation</li><li>Machine learning</li><li>6G and IoT</li>
+    </ul>
+
+    <div class="pub-toolbar" data-reveal>
+      <div class="pub-filter" role="group" aria-label="Filter publications">
+        <button type="button" data-filter="all" aria-pressed="true">All <span>16</span></button>
+        <button type="button" data-filter="published" aria-pressed="false">Published <span>5</span></button>
+        <button type="button" data-filter="accepted" aria-pressed="false">Accepted <span>4</span></button>
+        <button type="button" data-filter="review" aria-pressed="false">Under review <span>7</span></button>
+      </div>
+      <p class="pub-count" id="pub-count" aria-live="polite">Showing all 16 works</p>
+    </div>
+
+    <ol class="pub-list">
+        <li class="pub" data-status="published" data-reveal>
+          <div class="pub-head"><span class="status status-published">Published</span><span class="pub-type">Journal</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">Machine Learning-Driven Gain Prediction of a High-Performance Dual-Wideband Decoupling-Enhanced Graphene MIMO Antenna for THz Applications</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. A. A. Mamun, J. K. Dea, and M. G. Mustafa</p>
+          <p class="pub-venue"><span class="venue">Diamond &amp; Related Materials</span>, 2026.</p>
+          <div class="pub-foot"><a class="pub-doi" href="https://doi.org/10.1016/j.diamond.2026.114121" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>DOI: 10.1016/j.diamond.2026.114121</span></a></div>
+        </li>
+        <li class="pub" data-status="published" data-reveal>
+          <div class="pub-head"><span class="status status-published">Published</span><span class="pub-type">Journal</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">Design and Performance Analysis of a PBG Substrate MIMO Antenna with RLC Validation for 6G and IoT Applications</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. H. Riad, I. Das, A. Alkhaibari, J. J. Tiang, N. S. S. Singh, and M. A. Haque</p>
+          <p class="pub-venue"><span class="venue">Discover Internet of Things</span>, 2026.</p>
+          <div class="pub-foot"><a class="pub-doi" href="https://doi.org/10.1007/s43926-026-00543-z" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>DOI: 10.1007/s43926-026-00543-z</span></a></div>
+        </li>
+        <li class="pub" data-status="published" data-reveal>
+          <div class="pub-head"><span class="status status-published">Published</span><span class="pub-type">Book chapter</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">28 GHz Patch Antennas for 5G Wireless Applications: A Comprehensive Review</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. S. Rana, N. M. M. Mujahid, and T. Hasan</p>
+          <p class="pub-venue">In <span class="venue">Information Systems Engineering and Management</span>, 2026, pp. 205-218.</p>
+          <div class="pub-foot"><a class="pub-doi" href="https://doi.org/10.1007/978-3-032-19196-0_16" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>DOI: 10.1007/978-3-032-19196-0_16</span></a></div>
+        </li>
+        <li class="pub" data-status="published" data-reveal>
+          <div class="pub-head"><span class="status status-published">Published</span><span class="pub-type">Conference</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">Design of a High Performance Nano Band Microstrip Antenna with Three Rectangular Side Slots for THz Applications</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. A. A. Mamun, S. A. Bipul, T. Hasan, and H. Datta</p>
+          <p class="pub-venue"><span class="venue">IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN 2026)</span>.</p>
+          <div class="pub-foot"><a class="pub-doi" href="https://doi.org/10.1109/QPAIN69676.2026.11545910" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>DOI: 10.1109/QPAIN69676.2026.11545910</span></a></div>
+        </li>
+        <li class="pub" data-status="published" data-reveal>
+          <div class="pub-head"><span class="status status-published">Published</span><span class="pub-type">Conference</span><span class="pub-year">2024</span></div>
+          <h3 class="pub-title">Enhancing Power Grid Reliability in Bangladesh: An IoT-Based Approach to Transmission Line Fault Detection</h3>
+          <p class="pub-authors">M. N. Alam, M. Z. H. Buiyan, M. A. A. H. Anik, F. Tanvir, and <b>T. A. Fahim</b></p>
+          <p class="pub-venue"><span class="venue">2024 IEEE 3rd International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON)</span>, Dhaka, Bangladesh, Nov. 2024, pp. 224-229.</p>
+          <div class="pub-foot"><a class="pub-doi" href="https://doi.org/10.1109/RAAICON64172.2024.10928383" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>DOI: 10.1109/RAAICON64172.2024.10928383</span></a></div>
+        </li>
+        <li class="pub" data-status="accepted" data-reveal>
+          <div class="pub-head"><span class="status status-accepted">Accepted</span><span class="pub-type">Journal</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">A Compact THz MIMO Antenna with Multi-Resonance and Low Mutual Coupling for High-Speed Communication</h3>
+          <p class="pub-authors">M. A. Haque, <b>T. A. Fahim</b>, M. H. Riad, J. J. Tiang, and N. S. S. Singh</p>
+          <p class="pub-venue"><span class="venue">Engineering, Technology &amp; Applied Science Research</span>, vol. 16, no. 6, pp. 40550-40559.</p>
+          <div class="pub-foot"><a class="pub-doi" href="https://doi.org/10.48084/etasr.18783" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>DOI: 10.48084/etasr.18783</span></a></div>
+        </li>
+        <li class="pub" data-status="accepted" data-reveal>
+          <div class="pub-head"><span class="status status-accepted">Accepted</span><span class="pub-type">Conference</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">Design of a Compact Modified Inset-Fed Circular and Inverted U-Shaped Patch Antenna for Terahertz Applications</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. S. Rana, S. A. Bipul, T. Hasan, N. M. M. Mujahid, and H. Datta</p>
+          <p class="pub-venue"><span class="venue">11th International Conference on Information and Communication Technology for Intelligent Systems (ICTIS 2026)</span>.</p>
+          <div class="pub-foot"><a class="pub-doi" href="https://doi.org/10.1007/978-3-032-43955-0_4" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>DOI: 10.1007/978-3-032-43955-0_4</span></a></div>
+        </li>
+        <li class="pub" data-status="accepted" data-reveal>
+          <div class="pub-head"><span class="status status-accepted">Accepted</span><span class="pub-type">Conference</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">A Dual-Band High-Gain Multiresonance Graphene Based THz Antenna for Future 6G Applications</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. A. A. Mamun, J. K. Dea, and N. J. Sumaiya</p>
+          <p class="pub-venue"><span class="venue">2026 IEEE International Conference on Microwave, Antennas, RF and Sensors</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Accepted for publication</span></div>
+        </li>
+        <li class="pub" data-status="accepted" data-reveal>
+          <div class="pub-head"><span class="status status-accepted">Accepted</span><span class="pub-type">Conference</span><span class="pub-year">2026</span></div>
+          <h3 class="pub-title">Isolation-Wall Integrated Graphene THz MIMO Antenna with Wideband and High-Diversity Performance for 6G Applications</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. A. A. Mamun, M. G. Mustafa, and M. A. Haque</p>
+          <p class="pub-venue"><span class="venue">2nd International Conference on Advances in Computing, Communication, Electrical, and Smart Systems (iCACCESS 2026)</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Accepted for publication</span></div>
+        </li>
+        <li class="pub" data-status="review" data-reveal>
+          <div class="pub-head"><span class="status status-review">Under review</span><span class="pub-type">Journal</span></div>
+          <h3 class="pub-title">A Novel Clustered-Slot THz Multi-Element Radiator with Circuit Validation and Hybrid Learning for UAV-Assisted 6G Smart Cities</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. H. Riad, J. J. Tiang, N. S. S. Singh, and M. A. Haque</p>
+          <p class="pub-venue">Submitted to <span class="venue">Array</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Manuscript under peer review</span></div>
+        </li>
+        <li class="pub" data-status="review" data-reveal>
+          <div class="pub-head"><span class="status status-review">Under review</span><span class="pub-type">Journal</span></div>
+          <h3 class="pub-title">ML/DL Assisted Design of a Flower-Shaped Two-Port Antenna for 6G IoT Applications with ECM Validation</h3>
+          <p class="pub-authors">M. A. Haque, <b>T. A. Fahim</b>, M. H. Riad, J. J. Tiang, N. S. S. Singh, Md. M. Islam, M. R. Rashel, and M. Tlemcani</p>
+          <p class="pub-venue">Submitted to <span class="venue">Engineering Reports</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Manuscript under peer review</span></div>
+        </li>
+        <li class="pub" data-status="review" data-reveal>
+          <div class="pub-head"><span class="status status-review">Under review</span><span class="pub-type">Journal</span></div>
+          <h3 class="pub-title">Compact Multiresonant Graphene-Based THz Antenna with RLC Circuit Validation and ML-Assisted Efficiency Prediction for Advanced Wireless Applications</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. A. A. Mamun, J. K. Dea, and M. G. Mustafa</p>
+          <p class="pub-venue">Submitted to <span class="venue">Scientific Reports</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Manuscript under peer review</span></div>
+        </li>
+        <li class="pub" data-status="review" data-reveal>
+          <div class="pub-head"><span class="status status-review">Under review</span><span class="pub-type">Journal</span></div>
+          <h3 class="pub-title">Design and Multi-Level Validation of a Penta-Slot Graphene THz MIMO Antenna Using RLC Circuit Modeling and Hybrid Machine Learning</h3>
+          <p class="pub-authors">M. A. Haque, <b>T. A. Fahim</b>, M. H. Riad, J.-J. Tiang, and N. S. S. Singh</p>
+          <p class="pub-venue">Submitted to <span class="venue">SN Computer Science</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Manuscript under peer review</span></div>
+        </li>
+        <li class="pub" data-status="review" data-reveal>
+          <div class="pub-head"><span class="status status-review">Under review</span><span class="pub-type">Journal</span></div>
+          <h3 class="pub-title">High-Performance Quad-Resonant THz MIMO Antenna with Twin Decoupling Walls for Short-Range Industrial IoT Applications</h3>
+          <p class="pub-authors">M. A. Haque, <b>T. A. Fahim</b>, M. H. Riad, Md. S. Mahmud, J. J. Tiang, and N. S. S. Singh</p>
+          <p class="pub-venue">Submitted to <span class="venue">Results in Optics</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Manuscript under peer review</span></div>
+        </li>
+        <li class="pub" data-status="review" data-reveal>
+          <div class="pub-head"><span class="status status-review">Under review</span><span class="pub-type">Journal</span></div>
+          <h3 class="pub-title">Super-Wideband Graphene-Based THz MIMO Antenna with Machine-Learning-Based Performance Prediction for IoT- and IoNT-Enabled 6G Smart Cities</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, M. G. Mustafa, M. S. Uddin, J. K. Dea, and K. R. U. Rahman</p>
+          <p class="pub-venue">Submitted to <span class="venue">Measurement</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Manuscript under peer review</span></div>
+        </li>
+        <li class="pub" data-status="review" data-reveal>
+          <div class="pub-head"><span class="status status-review">Under review</span><span class="pub-type">Journal</span></div>
+          <h3 class="pub-title">A UWB Dual-Port Nested-Hexagonal THz Antenna for Contactless Intra-Satellite Communication</h3>
+          <p class="pub-authors"><b>T. A. Fahim</b>, K. R. U. Rahman, and M. G. Mustafa</p>
+          <p class="pub-venue">Submitted to <span class="venue">PLOS One</span>.</p>
+          <div class="pub-foot"><span class="pub-pending">Manuscript under peer review</span></div>
+        </li>
+    </ol>
+
+    <div class="research-links" data-reveal>
+      <a class="btn btn-outline" href="https://scholar.google.com/citations?user=vqHgvY0AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="logo logo-scholar" aria-hidden="true" focusable="false"><use href="#i-scholar"/></svg>Google Scholar</a>
+      <a class="btn btn-outline" href="https://www.researchgate.net/profile/Tanvir-Ahmed-Fahim" target="_blank" rel="noopener"><svg class="logo logo-researchgate" aria-hidden="true" focusable="false"><use href="#i-researchgate"/></svg>Visit ResearchGate</a>
+      <a class="btn btn-outline" href="https://orcid.org/0009-0000-4801-7598" target="_blank" rel="noopener"><svg class="logo logo-orcid" aria-hidden="true" focusable="false"><use href="#i-orcid"/></svg>ORCID</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head split" data-reveal>
+      <div>
+        <h2>Engineering Projects</h2>
+      </div>
+      <p>Projects in embedded systems, robotics, power-system monitoring and signal processing. Select any image to view the figures.</p>
+    </div>
+    <div class="projects">
+      <article class="project" data-reveal>
+        <div class="project-media"><div class="gallery" data-gallery><a class="gallery-main" href="assets/img/projects/health-prototype.jpg" data-caption="ESP32 health-monitoring prototype"><img src="assets/img/projects/health-prototype-sm.jpg" alt="ESP32 health-monitoring prototype" loading="lazy" decoding="async"><span class="gallery-hint">View 3 images</span></a><a class="fig" href="assets/img/projects/health-dashboard.jpg" data-caption="Blynk EEG and SpO₂ monitoring dashboard"><img src="assets/img/projects/health-dashboard-sm.jpg" alt="Blynk EEG and SpO₂ monitoring dashboard" loading="lazy" decoding="async"></a><a class="fig" href="assets/img/projects/health-wiring.jpg" data-caption="ESP32, MAX30100, EEG sensor and OLED wiring"><img src="assets/img/projects/health-wiring-sm.jpg" alt="ESP32, MAX30100, EEG sensor and OLED wiring" loading="lazy" decoding="async"></a></div></div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-cat">Connected healthcare</span><time>Jul 2026</time></div>
+          <h3>ESP32-Based Multimodal Health Monitoring System</h3>
+          <p class="justify">Designed and developed an ESP32-based health monitoring system that integrates a MAX30100 pulse oximeter, a three-electrode EEG sensor and an OLED display for real-time physiological-signal acquisition, with Wi-Fi-enabled remote monitoring through the Blynk IoT platform.</p>
+          <ul class="tags"><li>ESP32</li><li>IoT</li><li>Biomedical instrumentation</li><li>MAX30100</li><li>EEG</li><li>Blynk</li></ul>
+        </div>
+      </article>
+      <article class="project project--flip" data-reveal>
+        <div class="project-media"><div class="gallery" data-gallery><a class="gallery-main" href="assets/img/projects/robot-field-test.jpg" data-caption="Pipe inspection robot during field testing"><img src="assets/img/projects/robot-field-test-sm.jpg" alt="Pipe inspection robot during field testing" loading="lazy" decoding="async"><span class="gallery-hint">View 3 images</span></a><a href="assets/img/projects/robot-in-pipe.jpg" data-caption="Wall-press robot inside a pipeline"><img src="assets/img/projects/robot-in-pipe-sm.jpg" alt="Wall-press robot inside a pipeline" loading="lazy" decoding="async"></a><a class="fig" href="assets/img/projects/robot-components.jpg" data-caption="Robot components and sensor layout"><img src="assets/img/projects/robot-components-sm.jpg" alt="Robot components and sensor layout" loading="lazy" decoding="async"></a></div></div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-cat">Robotics and control</span><time>Jan 2025</time></div>
+          <h3>Advanced Pipe Inspection Robot</h3>
+          <p class="justify">Designed a pipe inspection robot for complex pipeline infrastructure, with a wall-press mechanism, a sensor suite and an adaptive control system that navigates the pipeline and transmits inspection data in real time.</p>
+          <ul class="tags"><li>Control systems</li><li>Navigation</li><li>Sensors</li><li>Robotics</li><li>Real-time data transmission</li></ul>
+        </div>
+      </article>
+      <article class="project" data-reveal>
+        <div class="project-media"><div class="gallery" data-gallery><a class="gallery-main" href="assets/img/projects/parking-perspective.jpg" data-caption="Smart car parking, complete prototype"><img src="assets/img/projects/parking-perspective-sm.jpg" alt="Smart car parking, complete prototype" loading="lazy" decoding="async"><span class="gallery-hint">View 3 images</span></a><a href="assets/img/projects/parking-overhead.jpg" data-caption="Parking layout and control electronics"><img src="assets/img/projects/parking-overhead-sm.jpg" alt="Parking layout and control electronics" loading="lazy" decoding="async"></a><a href="assets/img/projects/parking-gate.jpg" data-caption="Automated entrance gate and display"><img src="assets/img/projects/parking-gate-sm.jpg" alt="Automated entrance gate and display" loading="lazy" decoding="async"></a></div></div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-cat">Embedded systems</span><time>Dec 2024</time></div>
+          <h3>Smart Car Parking System</h3>
+          <p class="justify">Developed an IoT-based smart parking system that uses IR obstacle sensors, servo motors and LED indicators for automated gate control and real-time occupancy monitoring.</p>
+          <ul class="tags"><li>Microcontrollers</li><li>IR sensors</li><li>IoT</li><li>System design</li></ul>
+        </div>
+      </article>
+      <article class="project project--flip" data-reveal>
+        <div class="project-media"><div class="gallery" data-gallery><a class="gallery-main" href="assets/img/projects/fault-prototype.jpg" data-caption="Transmission line fault-detection prototype"><img src="assets/img/projects/fault-prototype-sm.jpg" alt="Transmission line fault-detection prototype" loading="lazy" decoding="async"><span class="gallery-hint">View 3 images</span></a><a class="fig" href="assets/img/projects/fault-system.jpg" data-caption="Sensor network and observation system"><img src="assets/img/projects/fault-system-sm.jpg" alt="Sensor network and observation system" loading="lazy" decoding="async"></a><a class="fig" href="assets/img/projects/fault-block-diagram.jpg" data-caption="Fault-detection system block diagram"><img src="assets/img/projects/fault-block-diagram-sm.jpg" alt="Fault-detection system block diagram" loading="lazy" decoding="async"></a></div></div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-cat">Power and communication</span><time>Oct 2024</time></div>
+          <h3>IoT-Based Transmission Line Fault Detection System</h3>
+          <p class="justify">Designed an IoT-enabled system for detecting and locating transmission line faults in Bangladesh's power grid, combining real-time sensor data, GPS for fault localization, GSM for instant alerts and Wi-Fi for remote monitoring. The work was published at IEEE RAAICON 2024.</p>
+          <ul class="tags"><li>GPS</li><li>GSM</li><li>IoT</li><li>Fault detection</li><li>Transmission lines</li></ul>
+        </div>
+      </article>
+      <article class="project" data-reveal>
+        <div class="project-media"><div class="gallery" data-gallery><a class="gallery-main fig" href="assets/img/projects/fir-brain-results.jpg" data-caption="FIR and Sobel filtering, brain image results"><img src="assets/img/projects/fir-brain-results-sm.jpg" alt="FIR and Sobel filtering, brain image results" loading="lazy" decoding="async"><span class="gallery-hint">View 3 images</span></a><a class="fig" href="assets/img/projects/fir-tank-results.jpg" data-caption="FIR and Sobel filtering, tank image results"><img src="assets/img/projects/fir-tank-results-sm.jpg" alt="FIR and Sobel filtering, tank image results" loading="lazy" decoding="async"></a><a class="fig" href="assets/img/projects/fir-workflow.jpg" data-caption="Noise reduction and edge-detection workflow"><img src="assets/img/projects/fir-workflow-sm.jpg" alt="Noise reduction and edge-detection workflow" loading="lazy" decoding="async"></a></div></div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-cat">Digital signal processing</span><time>Aug 2024</time></div>
+          <h3>FIR Filters for Image Processing Applications</h3>
+          <p class="justify">Designed and implemented FIR filters in MATLAB for noise reduction and edge detection in image processing, combining low-pass denoising with Sobel edge detection and thresholding.</p>
+          <ul class="tags"><li>MATLAB</li><li>DSP</li><li>FIR filter design</li><li>Image processing</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="experience">
+  <div class="container">
+    <div class="section-head split" data-reveal>
+      <div>
+        <h2>Experience</h2>
+      </div>
+      <div>
+        <p>Industrial training in television broadcasting and service in military communications.</p>
+        <a class="text-link" href="assets/docs/Tanvir-Ahmed-Fahim-Resume.pdf" download><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>Download professional résumé</a>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="tl-item" data-reveal>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-card">
+          <div class="tl-meta"><time>3 to 24 September 2026</time><span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Dhaka</span></div>
+          <h3>Industrial Trainee</h3>
+          <p class="tl-org">Nagorik TV</p>
+          <p class="justify">Gained practical exposure to television broadcasting operations, including studio production, control-room workflows, content management, and RF transmission. Followed the complete broadcast workflow across Studio, PCR, MCR, Ingest, Editing, Newsroom, CER, Archive, and RF transmission.</p>
+          <div class="gallery gallery-row" data-gallery><a href="assets/img/experience/nagorik-certificate.jpg" data-caption="Nagorik TV internship certificate, September 2026"><img src="assets/img/experience/nagorik-certificate-sm.jpg" alt="Nagorik TV internship certificate" loading="lazy" decoding="async"></a><a href="assets/img/experience/nagorik-rooftop.jpg" data-caption="Nagorik TV industrial training at the rooftop satellite antennas"><img src="assets/img/experience/nagorik-rooftop-sm.jpg" alt="Rooftop satellite antennas" loading="lazy" decoding="async"></a><a href="assets/img/experience/nagorik-presentation.jpg" data-caption="Nagorik TV industrial training, certificate presentation"><img src="assets/img/experience/nagorik-presentation-sm.jpg" alt="Certificate presentation at Nagorik TV" loading="lazy" decoding="async"></a></div>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-card">
+          <div class="tl-meta"><time>Oct 2020 to May 2021</time><span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Cox's Bazar</span></div>
+          <h3>Wireless Operator</h3>
+          <p class="tl-org">Field Intelligence Unit, Bangladesh Army</p>
+          <p class="justify">Served in the Field Intelligence Unit as a Wireless Operator, operating secure wireless communication systems, maintaining reliable communication between teams, and supporting intelligence missions while following operational protocols.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-card">
+          <div class="tl-meta"><time>Jul 2019 to Apr 2022</time><span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Bangladesh</span></div>
+          <h3>Soldier</h3>
+          <p class="tl-org">Bangladesh Army, Signals</p>
+          <p class="justify">Served in signals units supporting military communication networks and tactical field operations, developing discipline, teamwork, responsibility, and the ability to work effectively under pressure across multiple operational roles. Received the Best Soldier Award of 9 Signals Battalion in 2021.</p>
+          <div class="gallery gallery-row gallery-row-5" data-gallery><a href="assets/img/experience/army-signals-portrait.jpg" data-caption="Bangladesh Army Signals service portrait"><img src="assets/img/experience/army-signals-portrait-sm.jpg" alt="Bangladesh Army Signals service portrait" loading="lazy" decoding="async"></a><a href="assets/img/experience/army-portrait.jpg" data-caption="Bangladesh Army service"><img src="assets/img/experience/army-portrait-sm.jpg" alt="Bangladesh Army service photo" loading="lazy" decoding="async"></a><a href="assets/img/experience/army-podium.jpg" data-caption="Bangladesh Army ceremony"><img src="assets/img/experience/army-podium-sm.jpg" alt="At the podium during a Bangladesh Army ceremony" loading="lazy" decoding="async"></a><a href="assets/img/experience/army-ceremony.jpg" data-caption="Bangladesh Army ceremony stage"><img src="assets/img/experience/army-ceremony-sm.jpg" alt="On stage at a Bangladesh Army ceremony" loading="lazy" decoding="async"></a><a href="assets/img/experience/army-retirement-card.jpg" data-caption="Retirement card, personal identifiers redacted"><img src="assets/img/experience/army-retirement-card-sm.jpg" alt="Retirement card with personal identifiers redacted" loading="lazy" decoding="async"></a></div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="honors">
+  <div class="container">
+    <div class="section-head split" data-reveal>
+      <div>
+        <h2>Honors and Awards</h2>
+      </div>
+      <p>Academic, research and service awards from BAIUST and the Bangladesh Army.</p>
+    </div>
+
+    <article class="award-feature" data-reveal>
+      <div class="award-text">
+        <span class="award-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-trophy"/></svg>Best Poster Award</span>
+        <h3>A Butterfly-Shaped Slot Microstrip Patch Antenna: Design, Simulation, and Performance Assessment for Multiband Terahertz Application</h3>
+        <p>BAIUST Inter-Department Poster Presentation Competition, Fall 2025. Awarded on 8 December 2025.</p>
+      </div>
+      <div class="gallery" data-gallery><a class="gallery-main" href="assets/img/awards/poster-presentation.jpg" data-caption="Poster presentation, BAIUST, Fall 2025"><img src="assets/img/awards/poster-presentation-sm.jpg" alt="Poster presentation at BAIUST" loading="lazy" decoding="async"><span class="gallery-hint">View 3 images</span></a><a href="assets/img/awards/award-ceremony.jpg" data-caption="Best Poster Award presentation ceremony"><img src="assets/img/awards/award-ceremony-sm.jpg" alt="Best Poster Award ceremony" loading="lazy" decoding="async"></a><a href="assets/img/awards/poster-certificate.jpg" data-caption="Best Poster Award certificate, 8 December 2025"><img src="assets/img/awards/poster-certificate-sm.jpg" alt="Best Poster Award certificate" loading="lazy" decoding="async"></a></div>
+    </article>
+
+    <div class="honors">
+          <article class="honor" data-reveal style="--d:0ms">
+            <span class="icon-badge gold"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></span>
+            <div><h4>Dean's Award List</h4><p>First class position in B.Sc. EEE, BAIUST</p><time>2022 to 2026</time></div>
+          </article>
+          <article class="honor" data-reveal style="--d:80ms">
+            <span class="icon-badge gold"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-book"/></svg></span>
+            <div><h4>VC List Merit Tuition Waiver</h4><p>10-40% tuition waiver for academic excellence, 1st-4th and 6th-7th semesters</p><time>2022 to 2026</time></div>
+          </article>
+          <article class="honor" data-reveal style="--d:160ms">
+            <span class="icon-badge gold"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span>
+            <div><h4>Best Soldier Award</h4><p>9 Signals Battalion, Bangladesh Army</p><time>Dec 2021</time></div>
+          </article>
+          <article class="honor" data-reveal style="--d:240ms">
+            <span class="icon-badge gold"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cap"/></svg></span>
+            <div><h4>Board Scholarship</h4><p>Secondary School Certificate examination</p><time>Feb 2016</time></div>
+          </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="skills">
+  <div class="container">
+    <div class="section-head split" data-reveal>
+      <div>
+        <h2>Tools and Skills</h2>
+      </div>
+      <p>Languages: Bengali (native) and English (proficient).</p>
+    </div>
+    <div class="tools">
+          <article class="tool-card" data-reveal style="--d:0ms">
+            <div class="tool-top"><span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-antenna"/></svg></span></div>
+            <h3>Electromagnetics and simulation</h3>
+            <p>Model electromagnetic behaviour and explore antenna performance.</p>
+            <ul class="tags"><li>CST Studio Suite</li><li>HFSS</li><li>COMSOL</li><li>ADS</li></ul>
+          </article>
+          <article class="tool-card" data-reveal style="--d:80ms">
+            <div class="tool-top"><span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-code"/></svg></span></div>
+            <h3>Programming and embedded systems</h3>
+            <p>Connect computation, signal processing and embedded hardware.</p>
+            <ul class="tags"><li>Python</li><li>MATLAB</li><li>C</li><li>Arduino</li><li>Simulink</li></ul>
+          </article>
+          <article class="tool-card" data-reveal style="--d:160ms">
+            <div class="tool-top"><span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chip"/></svg></span></div>
+            <h3>Circuit and mechanical design</h3>
+            <p>Move between circuit analysis, VLSI layout and mechanical design.</p>
+            <ul class="tags"><li>LTspice</li><li>PSpice</li><li>Proteus</li><li>PSCAD</li><li>Microwind</li><li>SolidWorks</li><li>AutoCAD</li></ul>
+          </article>
+          <article class="tool-card" data-reveal style="--d:240ms">
+            <div class="tool-top"><span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pen"/></svg></span></div>
+            <h3>Research and communication</h3>
+            <p>Turn research results into clear figures, manuscripts and presentations.</p>
+            <ul class="tags"><li>LaTeX</li><li>Origin</li><li>SigmaPlot</li><li>Visio</li><li>Technical writing</li><li>Presentations</li></ul>
+          </article>
+    </div>
+
+    <div class="lead-head" data-reveal>
+      <h3>Leadership and Service</h3>
+      <p>Student organizations and service groups in which I have held responsibilities.</p>
+    </div>
+    <div class="leads">
+          <article class="lead-card" data-reveal style="--d:0ms">
+            <span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg></span>
+            <div>
+              <h4>IEEE BAIUST Student Branch</h4>
+              <p class="lead-role">Senior Executive Member <span>Nov 2024 to Nov 2025</span></p>
+              <p class="justify">Contributed to branch activities and supported the planning and coordination of academic and professional initiatives. Collaborated with fellow members to encourage student participation.</p>
+            </div>
+          </article>
+          <article class="lead-card" data-reveal style="--d:80ms">
+            <span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-robot"/></svg></span>
+            <div>
+              <h4>BAIUST Robotics Society</h4>
+              <p class="lead-role">General Secretary <span>Sep 2024 to Sep 2025</span></p>
+              <p class="justify">Coordinated society activities, technical events and student engagement initiatives. Worked with the team to organize programs, manage responsibilities and promote robotics learning.</p>
+            </div>
+          </article>
+          <article class="lead-card" data-reveal style="--d:160ms">
+            <span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span>
+            <div>
+              <h4>Bangladesh National Cadet Corps</h4>
+              <p class="lead-role">Cadet, FGC Platoon <span>Jun 2016 to Dec 2017</span></p>
+              <p class="justify">Participated in cadet training and organizational activities, developing discipline, teamwork, leadership and a strong sense of responsibility.</p>
+            </div>
+          </article>
+          <article class="lead-card" data-reveal style="--d:240ms">
+            <span class="icon-badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-compass"/></svg></span>
+            <div>
+              <h4>Shaheen Academy School and College Scouts</h4>
+              <p class="lead-role">Scout Member <span>Jan 2011 to Jan 2016</span></p>
+              <p class="justify">Took part in scouting activities, parade drills, community service and team programs, strengthening teamwork, discipline and social responsibility.</p>
+            </div>
+          </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-navy" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-intro" data-reveal>
+        <h2>Contact</h2>
+        <p>I welcome enquiries about research, PhD positions and collaboration. Email is the best way to reach me.</p>
+        <div class="email-row">
+          <a class="email-link" href="mailto:tanvirahmedfahim.baiust@gmail.com"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>tanvirahmedfahim.baiust@gmail.com</a>
+          <button class="copy-email" type="button" data-email="tanvirahmedfahim.baiust@gmail.com"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span>Copy email</span></button>
+        </div>
+        <ul class="contact-facts">
+          <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><a href="tel:+8801816741713">+880 1816-741713</a></li>
+          <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><span>Birsreshto Captain Jahangir Hall,<br>Cumilla 3501, Bangladesh</span></li>
+        </ul>
+      </div>
+
+      <ul class="profile-tiles" data-reveal>
+        <li><a href="https://www.linkedin.com/in/tanvir-ahmed-fahim" target="_blank" rel="noopener"><svg class="logo logo-linkedin" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg><span><b>LinkedIn</b>Professional profile</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=vqHgvY0AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="logo logo-scholar" aria-hidden="true" focusable="false"><use href="#i-scholar"/></svg><span><b>Google Scholar</b>Research publications</span></a></li>
+        <li><a href="https://www.researchgate.net/profile/Tanvir-Ahmed-Fahim" target="_blank" rel="noopener"><svg class="logo logo-researchgate" aria-hidden="true" focusable="false"><use href="#i-researchgate"/></svg><span><b>ResearchGate</b>Research network</span></a></li>
+        <li><a href="https://orcid.org/0009-0000-4801-7598" target="_blank" rel="noopener"><svg class="logo logo-orcid" aria-hidden="true" focusable="false"><use href="#i-orcid"/></svg><span><b>ORCID</b>0009-0000-4801-7598</span></a></li>
+        <li><a href="https://www.facebook.com/Tanvir.Ahmed.FAHIM.30" target="_blank" rel="noopener"><svg class="logo logo-facebook" aria-hidden="true" focusable="false"><use href="#i-facebook"/></svg><span><b>Facebook</b>Personal profile</span></a></li>
+        <li><a href="https://wa.me/8801816741713" target="_blank" rel="noopener"><svg class="logo logo-whatsapp" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span><b>WhatsApp</b>+880 1816-741713</span></a></li>
+      </ul>
+    </div>
+
+    <div class="message" data-reveal>
+      <div class="message-intro">
+        <h3>Send me a message</h3>
+        <p>Use this form to send a message directly to my email. I will reply as soon as I can.</p>
+      </div>
+      <form class="message-form" action="https://formsubmit.co/tanvirahmedfahim.baiust@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from your portfolio">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://tanvir-ahmed-fahim.github.io/thanks.html">
+        <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form-row">
+          <label>Your name<input name="name" required autocomplete="name" maxlength="100"></label>
+          <label>Your email<input type="email" name="email" required autocomplete="email" maxlength="254"></label>
+        </div>
+        <label>Subject<input name="subject" required maxlength="160"></label>
+        <label>Message<textarea name="message" required minlength="10" maxlength="5000" rows="5"></textarea></label>
+        <div class="form-foot">
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p>Delivered to my email through <a href="https://formsubmit.co" target="_blank" rel="noopener">FormSubmit</a>.</p>
+        </div>
+      </form>
+    </div>
+
+    <footer class="site-footer">
+      <p>© <span id="year">2026</span> Tanvir Ahmed Fahim. Last updated December 2026.</p>
+      <a href="#home">Back to top <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-up"/></svg></a>
+    </footer>
+  </div>
+</section>
 </main>
 
-<dialog class="lightbox" aria-labelledby="gallery-caption"><div class="lightbox-toolbar"><span id="gallery-position" aria-live="polite"></span><button type="button" class="gallery-close" aria-label="Close image gallery">Close ×</button></div><img class="lightbox-image" alt=""><div class="lightbox-bottom"><button type="button" class="gallery-prev" aria-label="Previous image">←</button><p id="gallery-caption" aria-live="polite"></p><button type="button" class="gallery-next" aria-label="Next image">→</button></div><a class="full-image" target="_blank" rel="noopener noreferrer">Open full-size image ↗</a></dialog>
+<button class="to-top" type="button" aria-label="Back to top"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-up"/></svg></button>
 
-<script type="application/json" id="gallery-data">
-{
-  "health": [
-    {"src": "health-prototype.jpeg", "caption": "ESP32 health-monitoring prototype"},
-    {"src": "health-dashboard.jpeg", "caption": "Blynk EEG and SpO₂ monitoring dashboard"},
-    {"src": "health-wiring.jpeg", "caption": "ESP32, MAX30100, EEG sensor and OLED wiring"}
-  ],
-  "robot": [
-    {"src": "robot-field-test.jpeg", "caption": "Pipe inspection robot — field testing"},
-    {"src": "robot-in-pipe.jpeg", "caption": "Wall-press robot inside a pipeline"},
-    {"src": "robot-components.jpeg", "caption": "Robot components and sensor layout"}
-  ],
-  "parking": [
-    {"src": "parking-perspective.jpeg", "caption": "Smart car parking — complete prototype"},
-    {"src": "parking-overhead.jpeg", "caption": "Parking layout and control electronics"},
-    {"src": "parking-gate.jpeg", "caption": "Automated entrance gate and display"}
-  ],
-  "fault": [
-    {"src": "fault-prototype.png", "caption": "Transmission line fault-detection prototype"},
-    {"src": "fault-system.png", "caption": "Sensor network and observation system"},
-    {"src": "fault-block-diagram.png", "caption": "Fault-detection system block diagram"}
-  ],
-  "fir": [
-    {"src": "fir-brain-results.jpeg", "caption": "FIR and Sobel filtering — brain image results"},
-    {"src": "fir-tank-results.jpeg", "caption": "FIR and Sobel filtering — tank image results"},
-    {"src": "fir-workflow.jpeg", "caption": "Noise reduction and edge-detection workflow"}
-  ],
-  "nagorik": [
-    {"src": "nagorik-certificate.png", "caption": "Nagorik TV internship certificate · September 2026"},
-    {"src": "nagorik-photo-1.png", "caption": "Nagorik TV industrial training · Rooftop satellite antennas"},
-    {"src": "nagorik-photo-2.png", "caption": "Nagorik TV industrial training · Photo 2"}
-  ],
-  "army": [
-    {"src": "army-new-photo.png", "caption": "Bangladesh Army Signals service portrait"},
-    {"src": "army-portrait.png", "caption": "Bangladesh Army service"},
-    {"src": "retirement-card-redacted.png", "caption": "Retirement card · personal identifiers redacted"}
-  ],
-  "awards": [
-    {"src": "poster-presentation.jpeg", "caption": "Poster presentation · BAIUST, Fall 2025"},
-    {"src": "award-ceremony.jpeg", "caption": "Best Poster Award presentation ceremony"},
-    {"src": "poster-award.jpeg", "caption": "Best Poster Award certificate · 8 December 2025"}
-  ]
-}
-</script>
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="lightbox-bar"><span class="lightbox-count" aria-live="polite"></span><button type="button" class="lightbox-close">Close</button></div>
+  <figure class="lightbox-figure"><img class="lightbox-img" alt=""><figcaption class="lightbox-caption"></figcaption></figure>
+  <div class="lightbox-nav">
+    <button type="button" class="lightbox-prev">Previous</button>
+    <a class="lightbox-full" target="_blank" rel="noopener">Open full size</a>
+    <button type="button" class="lightbox-next">Next</button>
+  </div>
+</dialog>
 </body>
 </html>
