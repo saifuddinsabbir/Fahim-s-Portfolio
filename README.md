@@ -15,7 +15,7 @@ favicon.svg
 assets/
   css/style.css
   js/main.js          mobile menu, publication filter, image viewer
-  docs/               CV and professional résumé (PDF)
+  docs/               CV (PDF)
   img/
     profile/          portrait
     projects/         project figures (name.jpg full size, name-sm.jpg thumbnail)
